@@ -1,207 +1,122 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tasnim Bazarbay - Portfolio</title>
+    <title>Tasnim Bazarbay | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <div class="top-blur-overlay"></div>
-
-    <div class="ambient-background">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-
-    <header class="animate-fade-down">
-        <nav class="glass-nav">
-            <a href="#home" class="nav-link active">About me</a>
-            <a href="#contact" class="nav-link">Contact</a>
+    <header>
+        <nav>
+            <div class="logo">TASNIM<b>.B</b></div>
+            <ul>
+                <li><a href="#main">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main id="home" class="hero-container">
-        
-        <div class="hero-content">
-            <div class="status-badge animate-fade-right delay-1">
-                <span class="pulse-dot"></span>
-                <span class="typewriter-text">Welcome to my digital space</span>
-            </div>
-            
-            <div class="typography-group animate-fade-up delay-2">
-                <h1 class="headline">
-                    Hi, I'm <br>
-                    <span class="text-gradient">Tasnim Bazarbay</span>
-                </h1>
-                <h2 class="sub-headline">IT Student & Design Enthusiast</h2>
-            </div>
-            
-            <div class="bio-card animate-fade-up delay-3">
-                <p>I am currently studying at <span class="highlight">APEC PETROTECHNIC</span> in the <span class="highlight-accent">SP-1/25</span> group.</p>
-                <p>I have a huge passion for design and drawing, and I'm absolutely fascinated by the IT sphere. I am just starting my journey in tech, but I am super excited to learn how to bring creative ideas to life through code and beautiful design!</p>
-            </div>
-            
-            <div class="action-group animate-fade-up delay-4">
-                <a href="#contact" class="btn btn-primary">
-                    <span>Contact Me</span>
-                    <div class="btn-glow"></div>
-                </a>
-            </div>
+    <main id="main">
+        <div class="hero">
+            <span class="status-badge">IT Student @ APEC PETROTECHNIC (SP-1/25)</span>
+            <h1>Turning code into<br>meaningful design.</h1>
+            <p>I am a beginner developer with a passion for building clean interfaces. Every project is a new step in my learning journey.</p>
+            <a href="#projects" class="hero-btn">See My Work</a>
         </div>
-
-        <div class="hero-visuals animate-fade-left delay-5">
-            <div class="visual-wrapper">
-                <h1 class="background-text">CREATIVE</h1>
-                
-                <div class="art-container floating-element">
-                    <div class="art-backlight"></div>
-                    <img src="my-art.png" alt="Tasnim Bazarbay Art" class="hero-art">
-                    <div class="art-shadow"></div>
-                </div>
-                
-                <div class="runaway-wrapper wrapper-1 runaway">
-                    <div class="floating-card float-anim-1">Design</div>
-                </div>
-                
-                <div class="runaway-wrapper wrapper-2 runaway">
-                    <div class="floating-card float-anim-2">Code</div>
-                </div>
-            </div>
-        </div>
-
     </main>
 
-    <section id="contact" class="contact-section animate-fade-up">
-        <h2 class="section-title">Let's Connect</h2>
-        <div class="social-links">
-            <a href="https://wa.me/77788634451" target="_blank" class="social-card tilt-card">
-                <span class="social-name">WhatsApp</span>
-                <span class="social-handle">Message Me</span>
-            </a>
-            
-            <a href="https://t.me/ergopk" target="_blank" class="social-card tilt-card">
-                <span class="social-name">Telegram</span>
-                <span class="social-handle">@ergopk</span>
-            </a>
-            
-            <a href="https://instagram.com/thetasnim.b" target="_blank" class="social-card tilt-card">
-                <span class="social-name">Instagram</span>
-                <span class="social-handle">@thetasnim.b</span>
-            </a>
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>ABOUT ME</h2>
+                    <p class="intro-p">I’m Tasnim, and honestly, I’m just at the start of my IT path. But that’s the exciting part.</p>
+                    <p>Coming from a background of drawing and design, I found my place in front-end development. I love the challenge of making things look good while keeping the logic sharp. My goal is simple: to get better every single day and eventually create products that people actually enjoy using.</p>
+                </div>
+            </div>
         </div>
     </section>
 
-    <footer class="site-footer">
-        <p>Designed & Coded with love by Tasnim Bazarbay | 2026</p>
+    <section id="skills">
+        <div class="container">
+            <h2>MY STACK</h2>
+            <div class="skills-flex">
+                <div class="skill-card">
+                    <div class="icon">HTML/CSS</div>
+                    <p>Building the structural foundation and styling modern layouts with precision.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="icon">UI DESIGN</div>
+                    <p>Focusing on visual harmony, typography, and clean user experiences.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="icon">DEV TOOLS</div>
+                    <p>Managing projects with Git, VS Code, and constantly learning new frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>LATEST PROJECTS</h2>
+            <div class="slider-wrapper">
+                <div class="slider">
+                    <div class="project-slide">
+                        <div class="tag">WEB APP</div>
+                        <h3>Find and Earn</h3>
+                        <p>A web platform designed to help people find lost items. It features user profiles and a rewards logic. This was my first deep dive into real development.</p>
+                        <a href="https://tasnimbazarbay.github.io/find-and-earn/" target="_blank" class="view-link">VIEW PROJECT →</a>
+                    </div>
+                    <div class="project-slide">
+                        <div class="tag">FUTURE CONCEPT</div>
+                        <h3>Next Big Thing</h3>
+                        <p>I’m currently studying more advanced tools to fill this space. This spot is reserved for my next challenge as I grow my skills.</p>
+                        <span class="loading-text">Coming Soon...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-header">
+                    <h2>LET'S CONNECT.</h2>
+                    <p>Whether you have a question or just want to say hi, my inbox is always open.</p>
+                    <div class="social-links">
+                        <a href="https://t.me/ergopk">Telegram</a>
+                        <a href="https://wa.me/77788634451">WhatsApp</a>
+                        <a href="https://instagram.com/thetasnim.b">Instagram</a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 TASNIM BAZARBAY. ALL RIGHTS RESERVED.</p>
+        </div>
     </footer>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            
-            /* --- 1. КАСТОМНЫЙ КУРСОР --- */
-            const dot = document.querySelector('.cursor-dot');
-            const outline = document.querySelector('.cursor-outline');
-            
-            window.addEventListener('mousemove', (e) => {
-                const posX = e.clientX;
-                const posY = e.clientY;
-                
-                // Мгновенное следование точки
-                dot.style.left = `${posX}px`;
-                dot.style.top = `${posY}px`;
-                
-                // Плавное следование круга
-                outline.animate({
-                    left: `${posX}px`,
-                    top: `${posY}px`
-                }, { duration: 400, fill: "forwards" });
-            });
-
-            // Реакция курсора на наведение (кнопки, ссылки, карточки)
-            const interactables = document.querySelectorAll('a, .btn, .tilt-card, .runaway');
-            interactables.forEach(el => {
-                el.addEventListener('mouseenter', () => {
-                    outline.style.transform = 'translate(-50%, -50%) scale(1.8)';
-                    outline.style.backgroundColor = 'rgba(0, 229, 168, 0.15)';
-                    outline.style.borderColor = 'transparent';
-                });
-                el.addEventListener('mouseleave', () => {
-                    outline.style.transform = 'translate(-50%, -50%) scale(1)';
-                    outline.style.backgroundColor = 'transparent';
-                    outline.style.borderColor = 'var(--accent-mint)';
-                });
-            });
-
-            /* --- 2. 3D НАКЛОН ДЛЯ КАРТОЧЕК (TILT EFFECT) --- */
-            const tiltCards = document.querySelectorAll('.tilt-card');
-            tiltCards.forEach(card => {
-                card.addEventListener('mousemove', (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    
-                    // Вычисляем угол наклона
-                    const rotateX = ((y - centerY) / centerY) * -15; // Макс 15 градусов
-                    const rotateY = ((x - centerX) / centerX) * 15;
-                    
-                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-10px)`;
-                });
-                
-                card.addEventListener('mouseleave', () => {
-                    // Плавный возврат в исходное положение
-                    card.style.transform = `perspective(1000px) rotateX(0) rotateY(0) translateY(0)`;
-                });
-            });
-
-            /* --- 3. УБЕГАЮЩИЕ КНОПКИ --- */
-            const runawayWrappers = document.querySelectorAll('.runaway');
-            runawayWrappers.forEach(wrapper => {
-                wrapper.addEventListener('mouseover', function() {
-                    // Случайное направление прыжка (от -200px до 200px)
-                    const randomX = (Math.random() > 0.5 ? 1 : -1) * (Math.random() * 150 + 100);
-                    const randomY = (Math.random() > 0.5 ? 1 : -1) * (Math.random() * 150 + 100);
-                    
-                    this.style.transform = `translate(${randomX}px, ${randomY}px)`;
-                    
-                    // Возвращаем на место через 2 секунды
-                    setTimeout(() => {
-                        this.style.transform = `translate(0px, 0px)`;
-                    }, 2000);
-                });
-            });
-
-            /* --- 4. SCROLL SPY ДЛЯ МЕНЮ --- */
-            const sections = document.querySelectorAll('main, section');
-            const navLinks = document.querySelectorAll('.nav-link');
-
-            window.addEventListener('scroll', () => {
-                let current = '';
-                sections.forEach(section => {
-                    const sectionTop = section.offsetTop;
-                    const sectionHeight = section.clientHeight;
-                    if (scrollY >= (sectionTop - sectionHeight / 3)) {
-                        current = section.getAttribute('id');
-                    }
-                });
-
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === `#${current}`) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        });
-    </script>
 
 </body>
 </html>
