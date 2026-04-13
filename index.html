@@ -1,86 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tasnim Bazarbay | Portfolio</title>
+    <title>Tasnim | Strawberry Matcha</title>
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
-
+    
     <header>
         <nav>
-            <div class="logo">TASNIM<b>.B</b></div>
             <ul>
-                <li><a href="#main">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Work</a></li>
-                <li><a href="#contacts">Contact</a></li>
+                <li><a href="#main">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#favorites">Фавориты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="main">
-        <div class="hero">
-            <span class="status-badge">IT Student @ APEC PETROTECHNIC (SP-1/25)</span>
-            <h1>Turning code into<br>meaningful design.</h1>
-            <p>I am a beginner developer with a passion for building clean interfaces. Every project is a new step in my learning journey.</p>
-            <a href="#projects" class="hero-btn">See My Work</a>
-        </div>
-    </main>
+    <section id="main">
+        <h1>Привет! Познакомься со мной</h1>
+        <img src="images/me.png" alt="Мой пиксельный аватар" class="pixel-art main-avatar">
+        <button>Начать знакомство</button>
+    </section>
 
     <section id="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <h2>ABOUT ME</h2>
-                    <p class="intro-p">I’m Tasnim, and honestly, I’m just at the start of my IT path. But that’s the exciting part.</p>
-                    <p>Coming from a background of drawing and design, I found my place in front-end development. I love the challenge of making things look good while keeping the logic sharp. My goal is simple: to get better every single day and eventually create products that people actually enjoy using.</p>
-                </div>
+        <div class="about-card">
+            <div class="about-text">
+                <h2>Обо мне</h2>
+                <p>Привет! Я Тасним и я учусь в APEC PETROTECHNIC в группе SP-1/25. Мне очень нравится дизайн, рисование и вообще сфера IT. Я люблю совмещать творчество и технологии, чтобы делать красивые и удобные интерфейсы.</p>
+            </div>
+            <div class="about-images">
+                <img src="images/laptop.png" alt="Ноутбук" class="pixel-art icon-large">
+                <img src="images/notebooks.png" alt="Тетради" class="pixel-art icon-large">
             </div>
         </div>
     </section>
 
     <section id="skills">
-        <div class="container">
-            <h2>MY STACK</h2>
-            <div class="skills-flex">
-                <div class="skill-card">
-                    <div class="icon">HTML/CSS</div>
-                    <p>Building the structural foundation and styling modern layouts with precision.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="icon">UI DESIGN</div>
-                    <p>Focusing on visual harmony, typography, and clean user experiences.</p>
-                </div>
-                <div class="skill-card">
-                    <div class="icon">DEV TOOLS</div>
-                    <p>Managing projects with Git, VS Code, and constantly learning new frameworks.</p>
-                </div>
+        <h2>Мои навыки</h2>
+        <div class="skills-container">
+            <div class="skill-bubble">
+                <img src="images/htmlandcssicon.png" alt="HTML и CSS" class="pixel-art skill-icon">
+                <p>HTML & CSS</p>
+            </div>
+            <div class="skill-bubble">
+                <img src="images/vscodeicon.png" alt="VS Code" class="pixel-art skill-icon">
+                <p>VS Code</p>
+            </div>
+            <div class="skill-bubble">
+                <img src="images/atom.png" alt="Основы IT" class="pixel-art skill-icon">
+                <p>IT База</p>
             </div>
         </div>
     </section>
 
     <section id="projects">
-        <div class="container">
-            <h2>LATEST PROJECTS</h2>
-            <div class="slider-wrapper">
-                <div class="slider">
-                    <div class="project-slide">
-                        <div class="tag">WEB APP</div>
-                        <h3>Find and Earn</h3>
-                        <p>A web platform designed to help people find lost items. It features user profiles and a rewards logic. This was my first deep dive into real development.</p>
-                        <a href="https://tasnimbazarbay.github.io/find-and-earn/" target="_blank" class="view-link">VIEW PROJECT →</a>
+        <h2>Мои проекты</h2>
+        <div class="slider-container">
+            <div class="projects-slider">
+                
+                <div class="project-card">
+                    <div class="project-image" style="background-color: var(--lavender);">
+                        <img src="images/laptop.png" alt="Find and Earn" class="pixel-art slider-img">
                     </div>
-                    <div class="project-slide">
-                        <div class="tag">FUTURE CONCEPT</div>
-                        <h3>Next Big Thing</h3>
-                        <p>I’m currently studying more advanced tools to fill this space. This spot is reserved for my next challenge as I grow my skills.</p>
-                        <span class="loading-text">Coming Soon...</span>
+                    <h3>Find and Earn</h3>
+                    <p>Современное онлайн-бюро находок. Тут можно выкладывать фото найденных вещей, списываться с владельцами и получать бонусы за добрые дела.</p>
+                    <a href="https://tasnimbazarbay.github.io/find-and-earn/" target="_blank" class="project-btn">Смотреть</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background-color: var(--strawberry-milk);">
+                        <img src="images/folder.png" alt="В разработке" class="pixel-art slider-img">
+                    </div>
+                    <h3>В разработке</h3>
+                    <p>Место для будущего проекта. В данный момент изучаю новые технологии для реализации.</p>
+                    <div class="project-btn" style="opacity: 0.5; cursor: default;">Скоро</div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background-color: var(--vanilla);">
+                        <img src="images/star.png" alt="Планируется" class="pixel-art slider-img">
+                    </div>
+                    <h3>Новая идея</h3>
+                    <p>Планируемый проект. Секция добавлена для демонстрации работы CSS-слайдера.</p>
+                    <div class="project-btn" style="opacity: 0.5; cursor: default;">Скоро</div>
+                </div>
+
+            </div>
+            <p class="scroll-hint">Листай вправо 👉</p>
+        </div>
+    </section>
+
+    <section id="favorites">
+        <div class="window-container">
+            <div class="window-header">
+                <span class="window-title">favorites.exe</span>
+                <div class="window-controls">
+                    <span class="control-btn"></span>
+                    <span class="control-btn"></span>
+                    <span class="control-btn"></span>
+                </div>
+            </div>
+
+            <div class="window-content">
+                <div class="favorite-item">
+                    <div>
+                        <h3 class="korean-text">딸기 우유</h3>
+                        <p>Клубничное молоко задает весь вайб и эстетику моим дизайнам.</p>
+                    </div>
+                    <img src="images/strawberrymilk.png" alt="Strawberry Milk" class="pixel-art fav-img">
+                </div>
+                
+                <div class="favorite-item">
+                    <div>
+                        <h3 class="japanese-text">抹茶ラテ</h3>
+                        <p>Матча латте — мой любимый напиток, чтобы спокойно сесть и сфокусироваться на коде.</p>
                     </div>
                 </div>
             </div>
@@ -88,34 +129,35 @@
     </section>
 
     <section id="contacts">
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-header">
-                    <h2>LET'S CONNECT.</h2>
-                    <p>Whether you have a question or just want to say hi, my inbox is always open.</p>
-                    <div class="social-links">
-                        <a href="https://t.me/ergopk">Telegram</a>
-                        <a href="https://wa.me/77788634451">WhatsApp</a>
-                        <a href="https://instagram.com/thetasnim.b">Instagram</a>
-                    </div>
-                </div>
-                
-                <form class="contact-form">
-                    <div class="form-row">
-                        <input type="text" placeholder="Name" required>
-                        <input type="email" placeholder="Email" required>
-                    </div>
-                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
-                    <button type="submit">SEND MESSAGE</button>
-                </form>
+        <div class="contact-header-wrap">
+            <h2>Свяжись со мной</h2>
+            <img src="images/paperlaneanddenvelope.png" alt="Почта" class="pixel-art contact-icon">
+        </div>
+        
+        <p class="contact-subtitle">Оставь заявку в форме или напиши мне напрямую в соцсетях!</p>
+
+        <form class="contact-form">
+            <div class="input-group">
+                <input type="text" placeholder="Твое имя" required>
             </div>
+            <div class="input-group">
+                <input type="email" placeholder="Твой Email" required>
+            </div>
+            <div class="input-group">
+                <textarea placeholder="Напиши мне что-нибудь крутое..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+
+        <div class="contact-links">
+            <a href="https://wa.me/77788634451" target="_blank" class="contact-btn">WhatsApp</a>
+            <a href="https://t.me/ergopk" target="_blank" class="contact-btn">Telegram</a>
+            <a href="https://instagram.com/thetasnim.b" target="_blank" class="contact-btn">Instagram</a>
         </div>
     </section>
 
     <footer>
-        <div class="container">
-            <p>© 2026 TASNIM BAZARBAY. ALL RIGHTS RESERVED.</p>
-        </div>
+        <p>© 2026 Tasnim Bazarbay. Сделано с <img src="images/pinkheart.png" alt="любовью" class="pixel-art heart-icon"> в APEC PETROTECHNIC.</p>
     </footer>
 
 </body>
